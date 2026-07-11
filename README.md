@@ -48,23 +48,6 @@ and the **value function** (expected discounted life-cycle cost) for every state
 
 ---
 
-## Key Results
-
-**Optimal maintenance policy.** For each protective-cover level, the optimal action is
-mapped over the corrosion–seismic damage plane. Preventive maintenance (**PM**) is
-optimal in the low-damage region, while essential maintenance (**EM**) becomes optimal
-once cumulative compound damage crosses the critical threshold at which the bridge must
-be rebuilt.
-
-![Optimal maintenance policy map](figures/policy_map.png)
-
-**Value-iteration convergence.** The value function converges within ~20 iterations,
-confirming a stable optimal policy.
-
-![Value iteration convergence](figures/value_iteration_convergence.png)
-
----
-
 ## Method at a glance
 
 ```
@@ -91,7 +74,6 @@ Ground-motion + fragility                                                       
 HMDP-Multihazard/
 ├── notebooks/
 │   └── hmdp_bridge_maintenance.ipynb   # End-to-end model: states → transitions → costs → policy
-├── figures/                            # Key result figures used in this README
 ├── requirements.txt                    # Python dependencies
 ├── LICENSE
 └── README.md
