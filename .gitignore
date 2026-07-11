@@ -1,0 +1,13 @@
+# Generated Excel outputs from the notebook
+*.xlsx
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
