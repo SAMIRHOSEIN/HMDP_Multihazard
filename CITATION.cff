@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "HMDP-Multihazard: Life-Cycle Maintenance Optimization for Deteriorating Highway Bridges under Seismic and Corrosion Hazards"
+abstract: >-
+  A hybrid Markov Decision Process (MDP) framework for optimal life-cycle
+  maintenance planning of ageing highway bridges subject to two interacting
+  hazards: progressive corrosion deterioration and sudden earthquakes. The
+  model is solved by dynamic programming (value iteration) to obtain the
+  optimal maintenance policy and expected discounted life-cycle cost.
+type: software
+authors:
+  - given-names: Amir
+    family-names: Moayyedi
+    affiliation: "Portland State University"
+license: MIT
+repository-code: "https://github.com/SAMIRHOSEIN/HMDP_Multihazard"
+url: "https://github.com/SAMIRHOSEIN/HMDP_Multihazard"
+keywords:
+  - Markov decision process
+  - dynamic programming
+  - bridge maintenance
+  - life-cycle cost
+  - seismic risk
+  - corrosion
+  - infrastructure
+  - reliability engineering
